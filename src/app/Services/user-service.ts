@@ -1,10 +1,12 @@
-import { inject, Service } from '@angular/core';
+import { inject, Injectable} from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { DepositModel } from '../Model/deposit';
 
 
 
-@Service()
+@Injectable({
+  providedIn: 'root'
+})
 export class UserService {
 
     http = inject(HttpClient); 
@@ -16,7 +18,7 @@ export class UserService {
 
         const token = localStorage.getItem('upitoken');
         if(!token){
-            return;
+            throw new Error('Token not found');
         }
         const payload = token.split('.')[1];
         const decoded = JSON.parse(atob(payload));

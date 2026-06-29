@@ -1,11 +1,13 @@
-import { Service } from '@angular/core';
+import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { inject } from '@angular/core';
 import { UserModel } from '../Model/user';
 import { AdminModel } from '../Model/admin';
 import { DepositModel } from '../Model/deposit';
 
-@Service()
+@Injectable({
+  providedIn: 'root'
+})
 export class AdminService {
 
      http = inject(HttpClient);
