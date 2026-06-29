@@ -1,0 +1,16 @@
+ <div id="container"> 
+    <div>
+        <h2>Deposit Amount</h2>
+    </div>
+    <div>
+        <form (ngSubmit)="deposit()">
+            <label>Accoun Number: </label>
+        <input type="text" placeholder="Enter Account Number" name="account" [(ngModel)]="depositData.accountNo"> <br><br>
+
+        <label>Amount: </label>
+        <input type="number" placeholder="Enter Amount" name="amount" [(ngModel)]="depositData.balance"><br><br>
+
+        <button type="submit">Submit</button>
+        </form>
+    </div>
+ </div>

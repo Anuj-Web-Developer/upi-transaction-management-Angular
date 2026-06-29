@@ -1,0 +1,23 @@
+<div id="container">
+
+    <header id="header">
+        <h2>User Dashboard</h2>
+    </header>
+
+    <div id="body">
+
+        <aside id="sidebar">
+            <a routerLink="/user/transfer">Transfer Money</a>
+            <a routerLink="#">Profile</a>
+            <a routerLink="#">Transaction History</a>
+            <a routerLink="#">Change Password</a>
+            <a><button (click)="logout()" id="logout-btn">Logout</button></a>
+        </aside>
+
+        <main id="content">
+            <router-outlet></router-outlet>
+        </main>
+
+    </div>
+
+</div>

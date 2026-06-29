@@ -1,0 +1,38 @@
+<div class="transfer-container">
+
+    <div class="transfer-card">
+
+        <h2>Transfer Money</h2>
+
+        <form (ngSubmit)="transfer()">
+
+            <div class="form-group">
+                <label>Receiver Account Number</label>
+                <input
+                    type="text"
+                    maxlength="12"
+                    placeholder="Enter Account Number"
+                    name="accountNo"
+                    [(ngModel)]="transferData.accountNo"
+                    >
+            </div>
+
+            <div class="form-group">
+                <label>Amount</label>
+                <input
+                    type="number"
+                    placeholder="Enter Amount"
+                    name="amount"
+                    [(ngModel)]="transferData.balance"
+                    >
+            </div>
+
+            <button type="submit">
+                Transfer
+            </button>
+
+        </form>
+
+    </div>
+
+</div>

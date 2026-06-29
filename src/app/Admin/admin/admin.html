@@ -1,0 +1,20 @@
+<div id="container">
+    <div id="header">
+        <header>Admin Dashboard</header>
+    </div>
+    <div id="body">
+        <aside id="sidebar">
+            <a routerLink="createAdmin">Create Admin</a> <br><br>
+            <a routerLink="deposit">Deposit</a><br><br>
+            <a routerLink="createUser">Create User</a>
+            <a><button (click)="logout()" id="logout-btn">Logout</button></a>
+        </aside>
+
+        <div id="main">
+            <main>
+                <router-outlet></router-outlet>
+            </main>
+        </div>
+
+    </div>
+</div>
